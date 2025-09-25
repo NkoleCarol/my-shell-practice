@@ -1,0 +1,14 @@
+Learning programming is amazing. Let me share what i have learned in my shell practice
+1. i now know how to create a folder in my home directory using mkdir command
+2. i have also learnt how to create subforders inside the main folder
+3. i have learnt the difference between relative and absolute paths. relative paths works with the current working directory while the absolute paths starts from the roots.
+4. i am able to move from one subfolder to the next and to create text by inserting i to enter the insert mode.
+5. Writing and saving files.
+
+some of the commands i used include;
+cd to go to home directory
+mkdir to create folder
+cd .. to move back one directory
+vim notes.txt to open or create in vim
+Esc to return to normal mode
+:wq to save and quit vim
